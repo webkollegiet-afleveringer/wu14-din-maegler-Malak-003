@@ -1,0 +1,110 @@
+.homeList
+    &__hero
+        background-image: url(/001 1.png)
+        background-size: cover
+        background-position: center 20%
+        background-repeat: no-repeat
+        display: flex
+        align-items: center
+        justify-content: center
+        padding: 40px 120px
+        position: relative
+        h1
+            position: relative
+            font-size: 40px
+            font-weight: bold
+            color: white
+
+        &::before
+            content: ''
+            position: absolute
+            inset: 0
+            background: rgb(22 42 65 / 83%)
+    &__list
+        display: flex
+        justify-content: center
+        gap: 25px
+        padding: 40px 120px 80px 120px
+        flex-wrap: wrap
+
+.filters
+    padding: 40px 120px 20px 265px
+
+    h3
+        font-size: 18px
+        font-weight: bold
+        color: #162A41
+        margin-bottom: 8px
+
+    &__line
+        width: 30px
+        border-bottom: 3px solid #162A41
+        margin-bottom: 28px
+
+    &__row
+        display: flex
+        gap: 15px
+        align-items: flex-end
+        flex-wrap: wrap
+
+    &__dropdown
+        display: flex
+        flex-direction: column
+        gap: 8px
+
+        select
+            width: 220px
+            padding: 10px 14px
+            border: 1px solid #ccc
+            font-size: 13px
+            color: #555
+            cursor: pointer
+
+    &__slider
+        display: flex
+        flex-direction: column
+        gap: 8px
+
+        input[type="range"]
+            width: 350px
+            height: 1px
+
+    &__price-labels
+        display: flex
+        justify-content: space-between
+        font-size: 14px
+        color: #555
+
+.agents
+    &__list
+        padding: 100px 120px 150px 120px
+        display: flex
+        gap: 20px
+        flex-wrap: wrap
+        justify-content: center
+.agent
+    border: solid 1px rgb(222, 221, 221)
+    padding-bottom: 20px
+    display: flex
+    flex-direction: column
+    align-items: center
+    color: black
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25)
+    h3
+        margin-top: 20px
+    p
+        margin-bottom: 15px
+        margin-top: 5px
+    &__img
+        width: 265px
+        height: 230px
+        object-fit: cover
+        object-position: center center
+    &__icons
+        display: flex
+        gap: 13px
+
+        img
+            width: 16px
+            height: 13px
+            object-fit: cover
